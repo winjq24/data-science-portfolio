@@ -16,4 +16,4 @@ With NumPy, pandas, and scikit-learn installed, run:
 python airbnb_color_ablation.py
 ```
 
-The default dataset is simulated. To use a prepared dataset, pass `--csv path/to/listings.csv`. Expected columns are `price`, `bedrooms`, `bathrooms`, `accommodates`, `room_type`, `neighbourhood`, and `dominant_color`. An optional `host_id` column keeps a host's listings together in the train or holdout set. The reported changes are colour-model error minus baseline error. Negative values favour including colour.
+The default dataset is simulated. To use a prepared dataset, pass `--csv path/to/listings.csv`. Expected columns are `price`, `bedrooms`, `bathrooms`, `accommodates`, `room_type`, `neighbourhood`, and `dominant_color`. The script groups the split by host when `host_id` is present, complete for all retained rows, and has at least two distinct values. Otherwise it uses a row-level split. The reported changes are colour-model error minus baseline error. Negative values favour including colour.
