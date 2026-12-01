@@ -25,3 +25,8 @@ Both samples use simulated data.
 ## Extended analyses
 
 See the [project guide](PROJECTS.md) for the rolling portfolio backtest, time-aware count modeling, and Hong Kong air-quality comparison.
+
+
+## Sydney Airbnb price prediction
+
+[Team project summary and runnable companion](AIRBNB.md) — A matched comparison of held-out prediction errors with and without listing-photo colour.
