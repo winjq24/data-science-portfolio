@@ -20,3 +20,8 @@ Both samples use simulated data.
 
 - [Portfolio allocation notebook](portfolio_allocation_demo.ipynb) — Run all cells in Python with NumPy, pandas, and SciPy. Compares minimum variance, risk parity, and maximum diversification.
 - [Burglary count-modeling script](burglary_count_demo.R) — Run `Rscript burglary_count_demo.R` with the MASS package installed. Compares Poisson and negative binomial models using Pearson dispersion.
+
+
+## Extended analyses
+
+See the [project guide](PROJECTS.md) for the rolling portfolio backtest, time-aware count modeling, and Hong Kong air-quality comparison.
