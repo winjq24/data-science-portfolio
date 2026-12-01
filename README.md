@@ -13,3 +13,10 @@ For my STAT4011 final-year project, I led a team studying how burglary complaint
 In a team project, I compared seven expected-return estimators for an S&P 500 portfolio. When the return estimates showed weak predictive signal, we compared risk-based allocations using a historical backtest. We selected risk parity after considering returns, drawdowns, and concentration.
 
 **Tools:** Python, R, SQL
+
+## Runnable code samples
+
+Both samples use simulated data.
+
+- [Portfolio allocation notebook](portfolio_allocation_demo.ipynb) — Run all cells in Python with NumPy, pandas, and SciPy. Compares minimum variance, risk parity, and maximum diversification.
+- [Burglary count-modeling script](burglary_count_demo.R) — Run `Rscript burglary_count_demo.R` with the MASS package installed. Compares Poisson and negative binomial models using Pearson dispersion.
